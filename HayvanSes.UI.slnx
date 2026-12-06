@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HayvanSes.Lib/HayvanSes.Lib.csproj" />
+  <Project Path="HayvanSes.UI/HayvanSes.UI.csproj" />
+</Solution>

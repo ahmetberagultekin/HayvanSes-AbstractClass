@@ -1,0 +1,12 @@
+C:\nesneyönelimprogram\HayvanSes.UI\HayvanSes.Lib\bin\Debug\net10.0\HayvanSes.Lib.deps.json
+C:\nesneyönelimprogram\HayvanSes.UI\HayvanSes.Lib\bin\Debug\net10.0\HayvanSes.Lib.dll
+C:\nesneyönelimprogram\HayvanSes.UI\HayvanSes.Lib\bin\Debug\net10.0\HayvanSes.Lib.pdb
+C:\nesneyönelimprogram\HayvanSes.UI\HayvanSes.Lib\obj\Debug\net10.0\HayvanSes.Lib.GeneratedMSBuildEditorConfig.editorconfig
+C:\nesneyönelimprogram\HayvanSes.UI\HayvanSes.Lib\obj\Debug\net10.0\HayvanSes.Lib.AssemblyInfoInputs.cache
+C:\nesneyönelimprogram\HayvanSes.UI\HayvanSes.Lib\obj\Debug\net10.0\HayvanSes.Lib.AssemblyInfo.cs
+C:\nesneyönelimprogram\HayvanSes.UI\HayvanSes.Lib\obj\Debug\net10.0\HayvanSes.Lib.csproj.CoreCompileInputs.cache
+C:\nesneyönelimprogram\HayvanSes.UI\HayvanSes.Lib\obj\Debug\net10.0\HayvanSes.Lib.dll
+C:\nesneyönelimprogram\HayvanSes.UI\HayvanSes.Lib\obj\Debug\net10.0\refint\HayvanSes.Lib.dll
+C:\nesneyönelimprogram\HayvanSes.UI\HayvanSes.Lib\obj\Debug\net10.0\HayvanSes.Lib.pdb
+C:\nesneyönelimprogram\HayvanSes.UI\HayvanSes.Lib\obj\Debug\net10.0\ref\HayvanSes.Lib.dll
+C:\nesneyönelimprogram\HayvanSes.UI\HayvanSes.Lib\obj\Debug\net10.0\HayvanSe.A8320CDE.Up2Date
